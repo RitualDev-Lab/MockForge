@@ -160,7 +160,7 @@ console.log(`Generated ${result.totalRows} rows across ${result.tables.length} t
 
 ---
 
-## 🏢 Enterprise Features ($50K–$250K ACV Capabilities)
+## ⚡ Features & Enterprise Capabilities
 
 * 🛡️ **Production Database Masking & Anonymization (HIPAA / GDPR / SOC 2)**: Pipe sanitized snapshots of live Postgres/MySQL production databases through MockForge to replace real customer names, SSNs, and credit cards with synthetically coherent mock data while preserving 100% of foreign-key relationships.
 * 🌐 **Ephemeral Mock API Servers (OpenAPI / Swagger / GraphQL)**: Spin up instant in-memory HTTP mock servers directly inside CI/CD test runners (GitHub Actions, GitLab CI) serving dynamic REST endpoints from schema definitions with zero cloud database spin-up latency.
@@ -168,7 +168,7 @@ console.log(`Generated ${result.totalRows} rows across ${result.tables.length} t
 
 ---
 
-## 📊 Performance Benchmarks
+## ⚖️ Comparison & Performance Benchmarks
 
 * **Throughput**: **88,000+ rows/second** generated and validated in-memory.
 * **Foreign Key Accuracy**: **100% validity** across 10,000+ relational test permutations.
