@@ -1,0 +1,24 @@
+{
+  "name": "@ritualdev-lab/mockforge",
+  "version": "0.1.0",
+  "description": "Deterministic relational mock-database & seed-data synthesizer (offline, FK-consistent)",
+  "type": "module",
+  "bin": {
+    "mockforge": "./bin/mockforge.mjs"
+  },
+  "main": "./bin/mockforge.mjs",
+  "scripts": {
+    "test": "node --test tests/",
+    "demo": "node bin/mockforge.mjs generate examples/schema.sql --count 3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RitualDev-Lab/MockForge.git"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": ["bin/mockforge.mjs"],
+  "keywords": ["testing", "fixtures", "seed-data", "synthetic-data", "sql", "mock-data"]
+}

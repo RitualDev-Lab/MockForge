@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  node:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Node tests
+        run: npm test
+
+  python:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install (editable, so the Action's import path works)
+        run: pip install -e . pytest
+      - name: Python tests
+        run: python -m pytest tests/ -q
+      - name: CLI smoke (mirrors action.yml usage)
+        run: python -m mockforge generate examples/schema.sql --count 10 --format sql --out /tmp/seed.sql && head -3 /tmp/seed.sql

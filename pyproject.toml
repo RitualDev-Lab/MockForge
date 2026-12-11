@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mockforge"
+version = "0.1.0"
+description = "Deterministic relational mock-database & seed-data synthesizer (offline, FK-consistent)"
+readme = "README.md"
+license = { text = "SEE LICENSE IN LICENSE" }
+requires-python = ">=3.9"
+keywords = ["testing", "fixtures", "seed-data", "synthetic-data", "sql"]
+
+[project.scripts]
+mockforge = "mockforge.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["mockforge*"]

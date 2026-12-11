@@ -10,21 +10,24 @@
 [![License](https://img.shields.io/badge/License-Proprietary%20/%20Community-orange)](./LICENSE)
 [![Zero VPS Cost](https://img.shields.io/badge/Cloud_Cost-$0.00/mo-success)](https://ritualdev.in/mockforge)
 
-**MockForge AI** is a blazing-fast, zero-cloud-overhead relational mock database and seed synthesizer. Powered by **Kahn's Topological DAG Sorter**, an **in-browser WebAssembly SQLite engine**, and **Gemini 1.5 Flash**, MockForge generates millions of synthetic rows with 100% foreign-key integrity at **88,000+ rows/second** — completely in-memory with $0 cloud compute overhead ($0 VPS).
+**MockForge** is a zero-dependency, offline relational seed synthesizer. It parses SQL DDL, builds the foreign-key dependency DAG with **Kahn's topological sorter**, and generates deterministic, **100% FK-consistent** rows in-memory — zero dependencies, $0 cloud cost, identical output for a given `--seed` on every machine.
 
 [Download Release](https://github.com/RitualDev-Lab/MockForge/releases/latest) • [CLI Quickstart](#-cli-quickstart) • [Python SDK](#-python-sdk-quickstart) • [Architecture](#-architecture) • [Enterprise Features](#-enterprise-features) • [Examples](./examples)
 
 ```bash
-# Zero-friction 30s quickstart via npx or pnpm dlx (no clone or live DB required)
-npx -y @ritualdev-lab/mockforge generate ./examples/schema.sql --count 10000 --format sql
-pnpm dlx @ritualdev-lab/mockforge generate ./examples/schema.sql --count 1000 --format json
+# Node CLI (from this repo, or after publish: npx @ritualdev-lab/mockforge)
+node bin/mockforge.mjs generate ./examples/schema.sql --count 100 --format sql
+
+# Python package (same engine — this is what the GitHub Action uses)
+pip install -e .          # or: python -m mockforge …
+python -m mockforge generate ./examples/schema.sql --count 100 --format json
 ```
 
 <p align="center">
   <img src="assets/demo.gif" alt="MockForge AI Live Terminal Demo" width="820" />
 </p>
 
-> 7-second terminal demo (see [`assets/demo.tape`](assets/demo.tape)): topologically sorts foreign-key DDL tables and synthesizes coherent seed rows at `88,000+ rows/sec` completely in-memory.
+> Terminal demo (see [`assets/demo.tape`](assets/demo.tape)): topologically sorts foreign-key DDL tables and synthesizes coherent seed rows completely in-memory.
 
 ### Hard Benchmarks: Before vs After
 
