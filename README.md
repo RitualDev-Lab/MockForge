@@ -6,7 +6,7 @@
 [![GitHub Release](https://img.shields.io/github/v/release/RitualDev-Lab/MockForge?color=blue&label=Release&logo=github)](https://github.com/RitualDev-Lab/MockForge/releases/latest)
 [![CLI Tool](https://img.shields.io/badge/CLI-mockforge-black?logo=gnubash)](https://github.com/RitualDev-Lab/MockForge/releases)
 [![Python SDK](https://img.shields.io/badge/Python-3.8+-blue?logo=python)](https://github.com/RitualDev-Lab/MockForge/releases)
-[![NPM Package](https://img.shields.io/badge/NPM-@ritualdev-lab/mockforge-red?logo=npm)](https://github.com/RitualDev-Lab/MockForge/releases)
+[![NPM Package](https://img.shields.io/npm/v/@ritualdev-lab/mockforge?color=red&label=npm&logo=npm)](https://www.npmjs.com/package/@ritualdev-lab/mockforge)
 [![License](https://img.shields.io/badge/License-Proprietary%20/%20Community-orange)](./LICENSE)
 [![Zero VPS Cost](https://img.shields.io/badge/Cloud_Cost-$0.00/mo-success)](https://ritualdev.in/mockforge)
 
@@ -15,8 +15,8 @@
 [Download Release](https://github.com/RitualDev-Lab/MockForge/releases/latest) • [CLI Quickstart](#-cli-quickstart) • [Python SDK](#-python-sdk-quickstart) • [Architecture](#-architecture) • [Enterprise Features](#-enterprise-features) • [Examples](./examples)
 
 ```bash
-# Node CLI (from this repo, or after publish: npx @ritualdev-lab/mockforge)
-node bin/mockforge.mjs generate ./examples/schema.sql --count 100 --format sql
+# Official npm package (published canonically from RitualDev-Lab/MockForge-Core):
+npx -y @ritualdev-lab/mockforge generate ./examples/schema.sql --count 100 --format sql
 
 # Python package (same engine — this is what the GitHub Action uses)
 pip install -e .          # or: python -m mockforge …
