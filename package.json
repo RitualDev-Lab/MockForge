@@ -1,6 +1,7 @@
 {
-  "name": "@ritualdev-lab/mockforge",
+  "name": "@ritualdev-lab/mockforge-workspace",
   "version": "0.1.0",
+  "private": true,
   "description": "Deterministic relational mock-database & seed-data synthesizer (offline, FK-consistent)",
   "type": "module",
   "bin": {
